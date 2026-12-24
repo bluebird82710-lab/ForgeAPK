@@ -1,0 +1,147 @@
+<resources>
+    <string name="app_name">ForgeAPK</string>
+    <string name="brand_tagline">Local Package Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_convert">Convert</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_tools">Tools</string>
+
+    <!-- Hero -->
+    <string name="hero_title">Package Any File to APK</string>
+    <string name="hero_subtitle">Inspect, align, and sign ZIP, AAB, HTML, or generic assets directly on your device.</string>
+    <string name="hero_badge_offline">100% ON-DEVICE</string>
+
+    <!-- Format Chips -->
+    <string name="format_zip">ZIP</string>
+    <string name="format_aab">AAB</string>
+    <string name="format_html">HTML</string>
+    <string name="format_any">ANY</string>
+
+    <!-- Source Picker -->
+    <string name="picker_title">Select source file</string>
+    <string name="picker_subtitle">Supports .zip, .aab, .html, .htm, .jar, or any payload</string>
+    <string name="picker_button">Browse Files</string>
+    <string name="picker_change">Change</string>
+    <string name="picker_try_sample">Try Sample HTML</string>
+    <string name="picker_sample_zip">Try Sample ZIP</string>
+    <string name="picker_inspecting">Inspecting archive…</string>
+
+    <!-- File Summary -->
+    <string name="summary_entries">%1$d entries</string>
+    <string name="summary_preview_web">Preview Web</string>
+    <string name="summary_view_contents">Inspect entries</string>
+    <string name="summary_hide_contents">Hide entries</string>
+
+    <!-- Configuration -->
+    <string name="config_title">Package Configuration</string>
+    <string name="config_app_label">App Name</string>
+    <string name="config_package_name">Package ID</string>
+    <string name="config_package_hint">e.g. com.forge.myapp</string>
+    <string name="config_package_error">Use lowercase reverse-domain format (e.g. com.app.name)</string>
+    <string name="config_version_name">Version Name</string>
+    <string name="config_version_code">Version Code</string>
+    <string name="config_min_sdk">Min SDK</string>
+    <string name="config_sign_apk">Sign APK (RSA-2048 v1 JAR)</string>
+    <string name="config_sign_subtitle">Writes MANIFEST.MF, CERT.SF, and CERT.RSA</string>
+    <string name="config_fullscreen">Fullscreen Web Shell</string>
+    <string name="config_fullscreen_subtitle">Marks HTML/Web wrapper manifest for immersive view</string>
+    <string name="config_zipalign">4-Byte Zip Alignment</string>
+    <string name="config_zipalign_subtitle">Aligns stored entries and resources table</string>
+
+    <!-- Build Pipeline -->
+    <string name="action_convert">Convert to APK</string>
+    <string name="action_converting">Building APK…</string>
+    <string name="stage_inspect">Inspecting source</string>
+    <string name="stage_extract">Extracting payload</string>
+    <string name="stage_manifest">Encoding binary manifest</string>
+    <string name="stage_pack">Packing &amp; aligning archive</string>
+    <string name="stage_sign">Signing with RSA-2048</string>
+    <string name="stage_done">Build complete</string>
+    <string name="build_log_title">Build Console</string>
+
+    <!-- Result -->
+    <string name="result_title">APK Ready</string>
+    <string name="result_save_apk">Save APK</string>
+    <string name="result_share_apk">Share</string>
+    <string name="result_inspect">Inspect</string>
+    <string name="result_new_conversion">New Build</string>
+    <string name="result_saved_snackbar">APK saved successfully</string>
+    <string name="result_signed_badge">SIGNED v1</string>
+    <string name="result_unsigned_badge">UNSIGNED</string>
+    <string name="result_sha256">SHA-256</string>
+    <string name="result_size">Output Size</string>
+    <string name="result_notes_title">Diagnostics &amp; Compatibility</string>
+
+    <!-- Vault -->
+    <string name="vault_title">Build Vault</string>
+    <string name="vault_subtitle">%1$d saved packages</string>
+    <string name="vault_search_hint">Search builds or package ID…</string>
+    <string name="vault_filter_all">All</string>
+    <string name="vault_empty_title">No builds forged yet</string>
+    <string name="vault_empty_subtitle">Convert a ZIP, AAB, HTML, or any local file to keep a signed archive history here.</string>
+    <string name="vault_empty_action">Start Converting</string>
+    <string name="vault_delete_confirm_title">Delete build?</string>
+    <string name="vault_delete_confirm_body">This removes %1$s and its exported APK file from local storage.</string>
+    <string name="vault_delete">Delete</string>
+    <string name="vault_cancel">Cancel</string>
+
+    <!-- Inspector -->
+    <string name="inspector_title">Package Inspector</string>
+    <string name="inspector_metadata">Package Metadata</string>
+    <string name="inspector_source">Source File</string>
+    <string name="inspector_output">Output File</string>
+    <string name="inspector_entries">Archive Entries (%1$d)</string>
+    <string name="inspector_copy_hash">Copy SHA-256</string>
+    <string name="inspector_hash_copied">SHA-256 copied</string>
+    <string name="inspector_file_missing">Output APK file was removed from device storage.</string>
+    <string name="inspector_back">Back</string>
+
+    <!-- Web Preview -->
+    <string name="preview_title">Web Preview</string>
+    <string name="preview_close">Close</string>
+    <string name="preview_js_label">JavaScript</string>
+
+    <!-- Tools / Settings -->
+    <string name="tools_title">Studio Tools</string>
+    <string name="tools_defaults_title">Build Defaults</string>
+    <string name="tools_default_prefix">Default Package Prefix</string>
+    <string name="tools_default_min_sdk">Default Min SDK</string>
+    <string name="tools_auto_sign">Auto-sign every build</string>
+    <string name="tools_auto_align">Enable 4-byte alignment</string>
+    <string name="tools_theme_title">Appearance</string>
+    <string name="tools_theme_system">System</string>
+    <string name="tools_theme_dark">Obsidian</string>
+    <string name="tools_theme_light">Paper</string>
+    <string name="tools_capabilities_title">Conversion Matrix</string>
+    <string name="tools_storage_title">Local Storage</string>
+    <string name="tools_storage_used">%1$s used by exported APKs</string>
+    <string name="tools_clear_cache">Clear Preview Cache</string>
+    <string name="tools_cache_cleared">Preview cache cleared</string>
+
+    <!-- Format Matrix Descriptions -->
+    <string name="matrix_html_title">HTML / HTM Single File &amp; Web Apps</string>
+    <string name="matrix_html_desc">Packages HTML, CSS, JS, and assets into assets/www/ with a generated binary AndroidManifest.xml, 4-byte alignment, and RSA-2048 v1 signature.</string>
+    <string name="matrix_zip_title">ZIP Archives (Web, Assets, or Prebuilt)</string>
+    <string name="matrix_zip_desc">Auto-detects index.html web bundles, prebuilt AndroidManifest+dex archives, or generic payloads with Zip Slip protection.</string>
+    <string name="matrix_aab_title">AAB (Android App Bundle)</string>
+    <string name="matrix_aab_desc">Extracts base/dex, base/assets, base/res, and base/lib into standard APK layout. Notes protobuf resources.pb when desktop bundletool is required.</string>
+    <string name="matrix_any_title">Any Other File</string>
+    <string name="matrix_any_desc">Wraps PDF, JSON, TXT, JS, image, or binary payloads into assets/payload/ paired with an index viewer inside the signed APK archive.</string>
+
+    <!-- Ads -->
+    <string name="tools_ads_title">Ad Monetization</string>
+    <string name="tools_ads_badge">LIVE</string>
+    <string name="tools_ads_desc">Google AdMob is active with a compact Banner Ad above the navigation bar and a frequency-capped Interstitial Ad when starting a new build (max once every 2 minutes).</string>
+    <string name="tools_ads_banner_label">Banner Ad</string>
+    <string name="tools_ads_interstitial_label">Interstitial Ad</string>
+    <string name="tools_ads_status_ready">Ready</string>
+    <string name="tools_ads_status_loading">Preloading…</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Conversion failed: %1$s</string>
+    <string name="error_unreadable">Unable to read the selected file.</string>
+    <string name="error_export_failed">Failed to save APK file.</string>
+    <string name="error_share_failed">No app found to share this APK.</string>
+    <string name="error_dismiss">Dismiss</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ForgeAPK",
+  "description": "Convert ZIP archives, AAB bundles, HTML web apps, and local files into structured, signed APK packages on-device with live inspection and vault history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
